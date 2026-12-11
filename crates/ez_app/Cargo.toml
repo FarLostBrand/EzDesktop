@@ -1,0 +1,10 @@
+[package]
+name = "ez_app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+gpui.workspace = true
+anyhow.workspace = true
+ez_theme = { path = "../ez_theme" }
+ez_files = { path = "../ez_files" }

@@ -1,0 +1,8 @@
+[package]
+name = "ez_theme"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+gpui.workspace = true
+serde.workspace = true

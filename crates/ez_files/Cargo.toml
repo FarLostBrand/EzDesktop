@@ -1,0 +1,13 @@
+[package]
+name = "ez_files"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+gpui.workspace = true
+anyhow.workspace = true
+dirs.workspace = true
+ez_theme = { path = "../ez_theme" }
+ez_fs = { path = "../ez_fs" }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif"] }
+ez_terminal = { path = "../ez_terminal" }
